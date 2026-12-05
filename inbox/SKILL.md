@@ -75,8 +75,8 @@ CJ's possible replies: **ok** · **edit** (change destination, section, tag, siz
 Write as soon as decisions are in, so stopping halfway loses nothing:
 
 - **Backlog:** append to the right section of `Backlog.md`:
-  `- [ ] Title — summary [goal:: G26.5] [size:: S] [added:: YYYY-MM-DD] [from:: [[YYYY-MM-DD]]] [scheduled:: YYYY-MM-DD] [due:: YYYY-MM-DD]`
-  All metadata goes in these inline fields, after the human-readable title/summary (TODO.md hides the fields except size and due). Omit `goal` when there is none, and omit the date fields when When is `—`. Use exactly this syntax; Dataview parses it.
+  `- [ ] Title — summary · goal · size · added YYYY-MM-DD · from [[YYYY-MM-DD]] [scheduled:: YYYY-MM-DD] [due:: YYYY-MM-DD]`
+  Both date fields are optional; omit them when When is `—`. Use exactly this inline-field syntax (Dataview parses it for TODO.md).
   For **M/L** items and any **Build/Try** item, add one indented context sub-bullet so the task could be handed to an agent: `    - Context: <why / which goal> · <relevant [[notes]] or URLs> · Done when: <concrete outcome>`. S errands stay one line.
 - **Rolled-over tasks:** reschedule = replace the `scheduled` value; someday = remove the `[scheduled:: …]` field; drop = delete the line (CJ approved it). Leave the rest of the line untouched.
 - **Topic note:** match CJ's fleeting-note style (loose bullets, no frontmatter unless the note already has one). Top line links the goal, related notes and plans. Ideas go under thematic headings as plain bullets, keeping CJ's wording. References go under `## Read` / `## Try` as `- [ ] [Title](url): one-line summary`. Embedded images (`![[...]]`) move with their ideas. Append to an existing note; never rewrite CJ's lines.
